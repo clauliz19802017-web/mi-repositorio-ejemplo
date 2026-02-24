@@ -1,2 +1,4 @@
-Este es un archivo de ejemplo para el curso de GitHub
+Este es un archivo de ejemplo para el curso de GitHub.
+
+Esta es una segunda línea en el Branch nueva-funcionalidad.
 
